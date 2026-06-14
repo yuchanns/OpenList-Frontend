@@ -22,7 +22,7 @@ import { OcWorkflow2 } from "solid-icons/oc"
 import { IoCopy, IoMove, IoHome, IoMagnetOutline } from "solid-icons/io"
 import { Component, lazy } from "solid-js"
 import { Group, UserRole } from "~/types"
-import { FaSolidBook, FaSolidDatabase } from "solid-icons/fa"
+import { FaSolidBook, FaSolidDatabase, FaSolidFilm } from "solid-icons/fa"
 import { TbArchive } from "solid-icons/tb"
 
 export type SideMenuItem = SideMenuItemProps & {
@@ -186,6 +186,12 @@ export const side_menu_items: SideMenuItem[] = [
     icon: SiMetabase,
     to: "/@manage/metas",
     component: lazy(() => import("./metas/Metas")),
+  },
+  {
+    title: "manage.sidemenu.media",
+    icon: FaSolidFilm,
+    to: "/@manage/media",
+    component: lazy(() => import("./media/Media")),
   },
   {
     title: "manage.sidemenu.indexes",
